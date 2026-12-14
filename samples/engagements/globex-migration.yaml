@@ -1,0 +1,50 @@
+asof: 2026-12-14
+name: Globex Platform Migration
+customer: Globex Corp
+owner: Dmitri (FDE)
+start_date: 2026-08-15
+target_date: 2027-02-01
+status: yellow
+summary: >
+  Migration of the legacy order platform is progressing, but a staging
+  environment delay on the customer side has pushed one milestone late.
+
+milestones:
+  - title: Migration plan approved
+    due: 2026-09-05
+    done: true
+  - title: Read-only replica stood up
+    due: 2026-10-10
+    done: true
+  - title: Staging cutover dry-run
+    due: 2026-12-05
+    done: false
+  - title: Production cutover
+    due: 2026-12-20
+    done: false
+  - title: Decommission legacy platform
+    due: 2027-01-25
+    done: false
+
+blockers:
+  - text: Customer has not provisioned the staging environment needed for the dry-run.
+    severity: medium
+    owner: Globex IT
+    since: 2026-11-24
+
+risks:
+  - text: A compressed cutover window raises the chance of a rollback over a weekend.
+    likelihood: medium
+    impact: high
+
+highlights:
+  - Read-only replica is live and validated against production checksums.
+  - Data mapping for the three largest tables is complete and reviewed.
+
+next_steps:
+  - Confirm the staging environment date with Globex IT.
+  - Reschedule the dry-run and protect the production cutover date.
+
+internal_notes:
+  - Staging slip is entirely on the customer; keep a written timeline for the SOW.
+  - Dmitri is stretched across two accounts this month — watch for burnout.

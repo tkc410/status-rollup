@@ -1,0 +1,46 @@
+asof: 2026-12-14
+name: ACME Claims Automation
+customer: ACME Insurance
+owner: Priya (FDE)
+start_date: 2026-09-01
+target_date: 2027-01-15
+status: green
+summary: >
+  Claims intake automation is on track. The pilot queue is processing live
+  traffic and the customer's ops team is trained on the review console.
+
+milestones:
+  - title: Discovery and data access
+    due: 2026-09-20
+    done: true
+  - title: Intake model integrated with claims API
+    due: 2026-10-25
+    done: true
+  - title: Pilot live on 10% of claims
+    due: 2026-11-30
+    done: true
+  - title: Rollout to 100% of claims
+    due: 2026-12-22
+    done: false
+  - title: Handover and runbook signed off
+    due: 2027-01-10
+    done: false
+
+blockers: []
+
+risks:
+  - text: Peak-season claims volume may exceed the pilot's tested throughput.
+    likelihood: low
+    impact: medium
+
+highlights:
+  - Pilot auto-resolved 38% of intake tickets with no human touch.
+  - Review console adopted by the full ops team ahead of schedule.
+
+next_steps:
+  - Scale the pilot from 10% to 100% of incoming claims.
+  - Finalize the operations runbook and schedule handover.
+
+internal_notes:
+  - Champion is excellent; use this as the reference account for renewals.
+  - Throughput headroom is thin — do not promise same-day during Q1 peak.

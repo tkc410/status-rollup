@@ -1,0 +1,55 @@
+asof: 2026-12-14
+name: Initech Support Chatbot
+customer: Initech LLC
+owner: Sam (FDE)
+start_date: 2026-10-01
+target_date: 2027-01-31
+status: red
+summary: >
+  The support chatbot build is at risk. Integration work is blocked on access
+  that has not arrived, and the delivery date is no longer credible without a reset.
+
+milestones:
+  - title: Requirements and success metrics agreed
+    due: 2026-10-20
+    done: true
+  - title: Knowledge base connector built
+    due: 2026-11-15
+    done: false
+  - title: Chatbot answering tier-1 tickets in staging
+    due: 2026-12-10
+    done: false
+  - title: Go-live on the support site
+    due: 2027-01-25
+    done: false
+
+blockers:
+  - text: No API credentials for the customer's helpdesk; integration cannot start.
+    severity: high
+    owner: Initech IT
+    since: 2026-11-10
+  - text: Knowledge base export is incomplete and arrives in an undocumented format.
+    severity: medium
+    owner: Sam (FDE)
+    since: 2026-11-28
+
+risks:
+  - text: Scope keeps expanding toward tier-2 tickets without a change order.
+    likelihood: high
+    impact: high
+  - text: If credentials slip past year end, the go-live date is unrecoverable.
+    likelihood: high
+    impact: high
+
+highlights:
+  - Requirements and tier-1 success metrics are agreed and signed.
+  - A working prototype answers sample questions from a static knowledge base.
+
+next_steps:
+  - Secure helpdesk API credentials from the customer's IT team.
+  - Agree a revised, realistic delivery timeline in writing.
+
+internal_notes:
+  - Customer POC is slipping on every commitment and the exec sponsor has disengaged.
+  - We are carrying this one; recommend an escalation call before we burn more hours.
+  - Margin is already negative this month on unpaid integration rework.
